@@ -1,0 +1,36 @@
+{
+  "name": "concrescence",
+  "version": "1.0.1",
+  "description": "Client for the Concrescence API",
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  },
+  "homepage": "https://concrescence.si/developers/",
+  "bugs": { "url": "https://concrescence.si/contact/" },
+  "keywords": [
+    "public-records",
+    "api-client",
+    "open-data",
+    "provenance"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  }
+}
