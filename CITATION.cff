@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the study whose figure you reproduce, and this code."
+title: "Concrescence reproductions and clients"
+type: software
+authors:
+  - name: "Concrescence"
+url: "https://concrescence.si/research/methods/"
+date-released: "2026-12-25"
+license: MIT
