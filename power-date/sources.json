@@ -1,0 +1,743 @@
+[
+ {
+  "url": "https://baxtel.com/news/texas-approves-2-58gw-gas-plant-to-power-vantage-s-frontier-ai-campus",
+  "published": "2026-11-26",
+  "accessed": "2026-12-21",
+  "publisher": "Baxtel (trade/aggregator, secondary; read via WebFetch summary)",
+  "license_note": "Unclear terms - QUARANTINE: do not republish; pointer only",
+  "sha256": "not saved (read via WebFetch)"
+ },
+ {
+  "url": "https://crusoe.ai/resources/newsroom/crusoe-announces-flagship-abilene-data-center-is-live",
+  "published": "2025-09-30",
+  "accessed": "2026-12-21",
+  "publisher": "Crusoe",
+  "license_note": "Public record / company disclosure; brief quote only, no redistribution of full text",
+  "sha256": "4d9d219de9cabd6659bf5b040befbfe0d2a3310142794ca81a15fa8492a5c890"
+ },
+ {
+  "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene",
+  "published": "2026-11-01",
+  "accessed": "2026-12-21",
+  "publisher": "Epoch AI (AI data centers directory; page 'Updated Nov. 1, 2026')",
+  "license_note": "Third-party estimates/derivations (not company claims). Page marks its graphs CC-BY; page-text reuse terms not verified. QUARANTINED pending terms check.",
+  "sha256": "6ae080af44f2b53a3ac9a86f6fd83a443d974e402ac66ba437ef746bf71aa383",
+  "quarantined": "terms unclear; linked and hashed, text not redistributed"
+ },
+ {
+  "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-milam",
+  "published": "2026-05-22",
+  "accessed": "2026-12-21",
+  "publisher": "Epoch AI (page 'Updated May 22, 2026')",
+  "license_note": "Third-party projection; terms as above. QUARANTINED.",
+  "sha256": "7658bd557381889d7a0a62925a1d17fcb2e6ee533fb20f3284c85c8697d4899b",
+  "quarantined": "terms unclear; linked and hashed, text not redistributed"
+ },
+ {
+  "url": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+  "published": "unknown (CSV fetched 2026-12-21)",
+  "accessed": "2026-12-21",
+  "publisher": "Epoch AI (secondary compilation)",
+  "license_note": "CC-BY 4.0 (page label; attribute Epoch AI)",
+  "sha256": "8012289e3400c6d78474b17deae756b5b6eb2fb461b01e5e2a777c2d2bbcb419"
+ },
+ {
+  "url": "https://finviz.com/news/349941/iren-announces-successful-energization-of-sweetwater-1",
+  "published": "2026-05-01",
+  "accessed": "2026-12-21",
+  "publisher": "IREN Ltd press release (GlobeNewswire, mirrored on finviz.com)",
+  "license_note": "Third-party mirror of a company press release; mirror terms not verified. Primary copy not retrieved (iren.gcs-web.com returned 403 in kill test). QUARANTINED for publication until primary copy or terms verified.",
+  "sha256": "1f32a43f6287b1b5cbed2e34fd7e450a318c7289570865ce1dacf59058520abc",
+  "quarantined": "terms unclear; linked and hashed, text not redistributed"
+ },
+ {
+  "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+  "published": null,
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": null,
+  "sha256": "efeec82fff86624ae94bc33a2ba5b042daeae326ec6d928fc8c1c4a6492077b5"
+ },
+ {
+  "url": "https://interchange.puc.texas.gov/Search/Filings?ControlNumber=59142",
+  "published": null,
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": null,
+  "sha256": "273a70991c17eb3d8e64659401f4d57956d1f048eb333cf0e9b451edc5c02627"
+ },
+ {
+  "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000026/a_wulfearningsrelease2026-.htm",
+  "published": "2026-02 (day not read)",
+  "accessed": "2026-12-21",
+  "publisher": "TeraWulf (SEC exhibit 99.1)",
+  "license_note": "Public record / company disclosure; brief quote only, no redistribution of full text",
+  "sha256": "9c0aa59360c46932fb538457107973c7dfd7d934d62c26a4066afbd751e1370f"
+ },
+ {
+  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/42/x",
+  "published": "2022-10-11",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Company press release, public; only short attributed quote (<=20 words) reproduced.",
+  "sha256": "c2133fe83e2ec6823dd95a4f584efc06044eaba7f7fe80d102d6aeee869abb07"
+ },
+ {
+  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/49/x",
+  "published": "2023-01-09",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Company press release, public; only short attributed quote (<=20 words) reproduced.",
+  "sha256": "cdacf511c68ef306a091666456c17bf694d928078144338a3026aa0a7f4acd3b"
+ },
+ {
+  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/66/x",
+  "published": "2023-07-24",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Company press release, public; only short attributed quote (<=20 words) reproduced.",
+  "sha256": "a6dc01e5445c675572acd3f26d063a0b26c77552e34364e03216ae4996151bc8"
+ },
+ {
+  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/72/x",
+  "published": "2023-10-09",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Company press release, public; only short attributed quote (<=20 words) reproduced.",
+  "sha256": "524a574fdf6e0618ec0410a558c6554961fcf30a2132c107a98f82a9d5b38dc6"
+ },
+ {
+  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/74/applied-digital-announces-energization-of-its-200-megawatt",
+  "published": "2023-10-20",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Company press release, public; only short attributed quote (<=20 words) reproduced.",
+  "sha256": "788a4200fb575d0cd12a5ebfc9051a8f4be415f23479eb4a9670eb5e7bbd9b63"
+ },
+ {
+  "url": "https://www.businesswire.com/news/home/20250819333311/en (read via archive copy https://web.archive.org/web/2025id_/https://www.businesswire.com/news/home/20250819333311/en; direct URL HTTP 403)",
+  "published": "2025-08-19 (from URL id; date line not separately read)",
+  "accessed": "2026-12-21",
+  "publisher": "Vantage Data Centers / Business Wire",
+  "license_note": "Public record / company disclosure; brief quote only, no redistribution of full text",
+  "sha256": "53afad6d69325c36d132f5b80388723ff7626f7d0c0230b92870e0c3cc7c8719"
+ },
+ {
+  "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-flagship-abilene-data-center-is-live",
+  "published": "2025-09-30",
+  "accessed": "2026-12-21",
+  "publisher": "Crusoe Energy Systems (company press release)",
+  "license_note": "Company press release on crusoe.ai; copyright Crusoe; reuse terms not stated on page. Short attributed quotes only; QUARANTINED for redistribution of text.",
+  "sha256": "4d9d219de9cabd6659bf5b040befbfe0d2a3310142794ca81a15fa8492a5c890",
+  "quarantined": "terms unclear; linked and hashed, text not redistributed"
+ },
+ {
+  "url": "https://www.datacenterdynamics.com/en/news/crusoe-begins-construction-on-second-phase-of-abilene-texas-data-center-campus-will-add-six-buildings",
+  "published": "2025-03-19",
+  "accessed": "2026-12-21",
+  "publisher": "DatacenterDynamics (trade press, by Sebastian Moss)",
+  "license_note": "Copyrighted trade-press article; terms unclear. Fact attributed to Crusoe by the article, not confirmed in a Crusoe document. QUARANTINED.",
+  "sha256": "503393fba348fc4840fcef4d91e1ffb2a69dd5fbb3832a2ae378f79dcf1e10fc",
+  "quarantined": "terms unclear; linked and hashed, text not redistributed"
+ },
+ {
+  "url": "https://www.datacenterfrontier.com/machine-learning/article/55326541/how-coreweave-and-poolside-are-teaming-up-in-west-texas-to-build-the-next-generation-of-ai-data-centers",
+  "published": "2025-10-29",
+  "accessed": "2026-12-21",
+  "publisher": "Data Center Frontier (trade press; read via WebFetch summary)",
+  "license_note": "Unclear terms - QUARANTINE: pointer only",
+  "sha256": "not saved (read via WebFetch)"
+ },
+ {
+  "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
+  "published": null,
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": null,
+  "sha256": "3bdf6546439634fac4539464ed95504f314f93a10072e695d83c1aecaa2cf927"
+ },
+ {
+  "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+  "published": null,
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": null,
+  "sha256": "b2efadd7a02765ebc2851c4fd96d31e96eb41d5c39ebe1a3a15f935f2c39beb5"
+ },
+ {
+  "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+  "published": null,
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": null,
+  "sha256": "02f0bde6ab5023e020a223a5cc7e24664440e8e430a592edd831dfe3b6abdf00"
+ },
+ {
+  "url": "https://www.ercot.com/news/releases",
+  "published": null,
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": null,
+  "sha256": "070484483371b2a044cf5a472d545ef9ff7924814d1c3cda9877d9cee0034c79"
+ },
+ {
+  "url": "https://www.galaxy.com/newsroom/ercot-confirms-1-63-gw-of-base-load-power-capacity-at-galaxys-helios-data-center-campus",
+  "published": "2026-12-17 (per Galaxy newsroom list)",
+  "accessed": "2026-12-21",
+  "publisher": "Galaxy Digital",
+  "license_note": "Public record / company disclosure; brief quote only, no redistribution of full text",
+  "sha256": "d4c9f3f5ad9a7e71b9fdedce6849ce7da306ef20ee70ad020e8adeacc469cea3"
+ },
+ {
+  "url": "https://www.galaxy.com/newsroom/galaxy-completes-phase-i-of-its-helios-data-center-campus",
+  "published": "2026-07-06",
+  "accessed": "2026-12-21",
+  "publisher": "Galaxy Digital",
+  "license_note": "Public record / company disclosure; brief quote only, no redistribution of full text",
+  "sha256": "b3112c714c3766625eb1aca680af774e31c91ff0f8cbd00ae5e1f5123e872d8b"
+ },
+ {
+  "url": "https://www.puc.texas.gov/agency/resources/pubs/news/",
+  "published": null,
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": null,
+  "sha256": "acea8b70fd0dbf1def8ae425f1b6896707a00bec21e22913d36dc515b0dffbda"
+ },
+ {
+  "url": "https://www.riotplatforms.com/riot-announces-groundbreaking-at-1-gw-data-center-facility-in-corsicana-navarro-county-texas/",
+  "published": "2022-10-19",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Company press release, public; only short attributed quote (<=20 words) reproduced.",
+  "sha256": "79601a2a83c956348283f60a3b20eee81321e8cfd065699442b3a98a0933df7e"
+ },
+ {
+  "url": "https://www.riotplatforms.com/riot-energizes-new-corsicana-facility-in-navarro-county-texas/",
+  "published": "2024-04-18",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Company press release, public; only short attributed quote (<=20 words) reproduced.",
+  "sha256": "16f136a94643a9617d326e6efa8c50130e9837dccf4040ef624b41ecdc025120"
+ },
+ {
+  "url": "https://www.riotplatforms.com/riot-platforms-launches-formal-evaluation-of-potential-ai-hpc-uses-for-remaining-600-mw-of-power-capacity-at-corsicana-facility/",
+  "published": "2025-01-21",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Company press release, public; only short attributed quote (<=20 words) reproduced.",
+  "sha256": "9f922a2907b972d525017efd01cf00824c292f27a3624a7aff830aa1b045c1fa"
+ },
+ {
+  "url": "https://www.riotplatforms.com/riot-platforms-reports-first-quarter-2025-financial-results-current-operational-and-financial-highlights/",
+  "published": "2025-05-01",
+  "accessed": "2026-12-21",
+  "publisher": "Riot Platforms",
+  "license_note": "Company press release, copyright Riot. Facts and link only.",
+  "sha256": "357bab04e48d4284d4ceb2b786f47b289a10ff4301d1de0a8a3d40c37b50c9fd"
+ },
+ {
+  "url": "https://www.riotplatforms.com/riot-platforms-reports-full-year-2023-financial-results-current-operational-and-financial-highlights/",
+  "published": "2024-02-22",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Company press release, public; only short attributed quote (<=20 words) reproduced.",
+  "sha256": "e0b0370523dfe91ef07b00979378098f5540e9f86555304da7ead52793c8bd70"
+ },
+ {
+  "url": "https://www.riotplatforms.com/riot-reports-full-year-2022-financial-results-current-operational-and-financial-highlights/",
+  "published": "2023-03-02",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Company press release, public; only short attributed quote (<=20 words) reproduced.",
+  "sha256": "236dfbce7da4a3253ef949a7373a076112cfc8fdf099f0356c02727e7d22329a"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000026/a_wulfearningsrelease2026-.htm",
+  "published": "2026-03-02",
+  "accessed": "2026-12-21",
+  "publisher": "TeraWulf Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "bd2f4f981c76e12ee18629ce29ce73d19a757d23b655f880e0bc06a8a7ad4004"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm",
+  "published": "2026-02-27",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "775cbf0764d0b462287f399c5d950644f85d7f4f3604ab091d4091b812d05170"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000083/a_wulfearningsreleaseq1202.htm",
+  "published": "2026-05-08",
+  "accessed": "2026-12-21",
+  "publisher": "TeraWulf Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "ee55afbc0d66229fc46d9b19caf5926daf69d1654e24228cf321d94ed0b063f0"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925102858/tm2529509d1_ex99-1.htm",
+  "published": "2025-10-28",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "2f912e859b20a44d3ada00e1f225f36b1ab460cf400b8eb183bebd38afc1aac3"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925122293/tm2533501d1_ex99d1.htm",
+  "published": null,
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": null,
+  "sha256": "016791a33d045275f88de2ab5a97734dd2caab956481415403a85b1ea3e9f7e6"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925124839/tm2534384d1_8k.htm",
+  "published": "2025-12-29",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "70285458bace2ff43459a1c91139b1bac443e4ef3ad79cb16f27ea7c7c9d6002"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm",
+  "published": "2026-11-06",
+  "accessed": "2026-12-21",
+  "publisher": "TeraWulf Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "bf45f86c0e80fbe13bee558970b787387022218990188efe0ae9de38a6591a2e"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+  "published": "2026-11-06",
+  "accessed": "2026-12-21",
+  "publisher": "TeraWulf Inc. (10-Q)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "04fe4cf2e91dca5709ae42f9ff43519d543cc3a8255f2fee2d9f7012adb71c56"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926004551/riot-20260116xex99d1.htm",
+  "published": "2026-01-16",
+  "accessed": "2026-12-21",
+  "publisher": "Riot Platforms, Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "f364ed947716fbd93f3480aea521182dc6f74165298d11059a6b9e4af5a40252"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926022288/riot-20260302xex99d1.htm",
+  "published": "2026-03-02",
+  "accessed": "2026-12-21",
+  "publisher": "Riot Platforms, Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "9cb9e7b4c7cf8dadaa1c79e4675b624af3374eed106fc5b3c8850126f400585a"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926022322/riot-20251231x10k.htm",
+  "published": "2026-03-02",
+  "accessed": "2026-12-21",
+  "publisher": "Riot Platforms, Inc. (10-K FY2025)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "7e0cf01bd256e8582b0efc60c076a6a0f1b3e3abc2fb5a633e04219e4ea5a28b"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926093406/riot-20260810xex99d2.htm",
+  "published": "2026-08-10",
+  "accessed": "2026-12-21",
+  "publisher": "Riot Platforms, Inc. (8-K Ex.99.2 presentation)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "08ba9bbdab4af93122834bda1b73b566cac1d43bba15297588c83fa32c2c8025"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-ex99d1.htm",
+  "published": "2026-11-04",
+  "accessed": "2026-12-21",
+  "publisher": "Riot Platforms, Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "5cd33ee75bdd892c11c5c1439b77b27200ce23b8b30a4575a2ab7824cb1d42cc"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
+  "published": "2026-11-04",
+  "accessed": "2026-12-21",
+  "publisher": "Riot Platforms 10-Q",
+  "license_note": "Public record / company disclosure; brief quote only, no redistribution of full text",
+  "sha256": "8cd73b1bfe550cdf30afad3b73e7e63e2df5986fdf0617c99be1afe46117f2c6"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+  "published": "2026-12-14",
+  "accessed": "2026-12-21",
+  "publisher": "Oracle (SEC 8-K ex99.1)",
+  "license_note": "Public record / company disclosure; brief quote only, no redistribution of full text",
+  "sha256": "40195502ed0afac26dcf256c36cbde6f2f84c14c0d64df62500c5a0de18be01f"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010325012168/dp234624_8k.htm",
+  "published": "2025-09-25",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "17f0b8af6c99699b8ded531e0b97c36bf2de88cb3617eb7885312c69aadb155a"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010325012168/dp234624_ex9901.htm",
+  "published": "2025-09-25",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "5ab31c90deba8db38e6911b09c2a839eb0159e84625b1749e2a94ab8188315d9"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010325014692/dp237330_8k.htm",
+  "published": "2025-11-13",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "68f756f8ec9cc4e4dc1d30c57000f85cb676f2d12d16d4b2a901117e918b2cdf"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010326001480/dp240991_ex9901.htm",
+  "published": "2026-02-03",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "ff3badf08bff1d5ebddfe0d792fc55d36330305e08638ac1d74888595c056346"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010326001966/dp241421_8k.htm",
+  "published": "2026-02-11",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "42184e677c735bb74a8a5b738e311be45edcadd18bfbfc93cad16fbd35c99424"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998925000110/ciphermining_businessupd.htm",
+  "published": "2025-11-03",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "280315af08db7058c79c10d9204755991b21efc1e210d35d094a6304985d8cf9"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998925000112/cifr-20250930.htm",
+  "published": "2025-11-03",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "SEC EDGAR public filing (US public record); company-authored; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "116b1da86eb097243761ac462e7550fda5df7a775e6449011ea009c571c87f89"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000007/cipherdigital_businessup.htm",
+  "published": "2026-02-24",
+  "accessed": "2026-12-21",
+  "publisher": "Cipher Digital Inc. (8-K Ex.99.2 business update)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "5dd9998ccf408ccb59d7940ffc65cbd40622acb11be476e0a6920590f83189c8"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm",
+  "published": "2026-02-24",
+  "accessed": "2026-12-21",
+  "publisher": "Cipher Digital Inc. (10-K FY2025)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "096614f29f1ff01cd761a5d86beb332eb35c3a3e193aac744da8df9092bc26a9"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000038/cipherdigital_businessup.htm",
+  "published": "2026-08-04",
+  "accessed": "2026-12-21",
+  "publisher": "Cipher Digital Inc. (8-K Ex.99.2 business update)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "a12d6ed0db819b114182e0ac0c0ea9bb013b91e3e60858888c6b21cbc8ddcd0d"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000043/barberlakeleaseamendmentpr.htm",
+  "published": "2026-09-25",
+  "accessed": "2026-12-21",
+  "publisher": "Cipher Digital Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "f470f5721fcef6a4fe011e34e979c100620706eb229c0dac490a5174c1e6dc81"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/cipherdigital_businessup.htm",
+  "published": "2026-11-02",
+  "accessed": "2026-12-21",
+  "publisher": "Cipher Digital (SEC 8-K business update)",
+  "license_note": "Public record / company disclosure; brief quote only, no redistribution of full text",
+  "sha256": "ceae8f8a1d308a17a38d7e9bedf65bc003441068ed77a71da52b447b2a6789b2"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/exh991-q326_earningsxprxvf.htm",
+  "published": "2026-11-02",
+  "accessed": "2026-12-21",
+  "publisher": "Cipher Digital Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "56149c49c0cb682912199c5ca2d9d921918f80f49b89d423969b53bac0174135"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000050/cifr-20260930.htm",
+  "published": "2026-11-02",
+  "accessed": "2026-12-21",
+  "publisher": "Cipher Digital Inc. (10-Q)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "bf6b773983645c44ae0b1ed9dba4afe8e0989dc54d97d228fd358694bc5e17b0"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828025008312/ex991-coreweavepressrelease.htm",
+  "published": "2025-02-27",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "25d880e7802b7e5dd1a7617f1f8e93cc57c1c0dd57775f78956c888d74f0b93f"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1839341/000162828026013305/core-20251231.htm",
+  "published": "2026-03-02",
+  "accessed": "2026-12-21",
+  "publisher": "Core Scientific, Inc. (10-K FY2025)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "05aba795ae46ba0c8d27bba27fd92887ac250faa74f9809474aac136824c35a8"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000012/q2fy26earningsdeck728am.htm",
+  "published": "2026-07-28",
+  "accessed": "2026-12-21",
+  "publisher": "Core Scientific, Inc. (8-K Ex.99.2 presentation)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "505ab256086307b0f568b65fc503a8e0b2dbcb421d7147e9ae82f425080ca8be"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/q3fy26earningsdeckvfinal.htm",
+  "published": "2026-11-05",
+  "accessed": "2026-12-21",
+  "publisher": "Core Scientific, Inc. (8-K Ex.99.2 presentation)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "81e7d870608c167871f8180564412b76324c18d30942b0be3a4ce7ce320d91ef"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/core-20260930.htm",
+  "published": "2026-11-05",
+  "accessed": "2026-12-21",
+  "publisher": "Core Scientific 10-Q",
+  "license_note": "Public record / company disclosure; brief quote only, no redistribution of full text",
+  "sha256": "4c05795c8db85c112115e6b5f57256a2ad0e0b2fad522e2933dc1e1423167117"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939225000005/glxy-20250331.htm",
+  "published": "2025-05-13",
+  "accessed": "2026-12-21",
+  "publisher": "Galaxy Digital Inc. (10-Q Q1 2025)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "b84923be651e553a2ae71f54041b283e890b7b40dc74876f74782d62780ac863"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939225000082/glxy-20250930.htm",
+  "published": "2025-11-10",
+  "accessed": "2026-12-21",
+  "publisher": "Galaxy Digital Inc. (10-Q Q3 2025)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "f827b5cb2ad3c3ad45585d5842c2737dd2c23109d8e7ddb311aff030b9c247b8"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000009/glxy-20251231xpressrelease_.htm",
+  "published": "2026-02-03",
+  "accessed": "2026-12-21",
+  "publisher": "Galaxy Digital Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "11899aa4f8c06cd35d93a80cbe963a7132b1ceff422f8d288c0ec028cd05a4a5"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000016/glxy-20251231.htm",
+  "published": "2026-02-26",
+  "accessed": "2026-12-21",
+  "publisher": "Galaxy Digital Inc. (10-K FY2025)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "31518b23215b25a8ff22ee52b377eb40d3f8e52e5823e228b1b65f5ec881ff1f"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000047/glxy-2026331xpressrelease.htm",
+  "published": "2026-04-28",
+  "accessed": "2026-12-21",
+  "publisher": "Galaxy Digital Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "7bad0a460a0dabe2b7015f70270e6e50b6ec719fcaf92e7933be575b461ab893"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000079/glxy-20260728.htm",
+  "published": "2026-07-28",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "f0e14dae57fc2607b9908e491fbfd1ac8106232f672de88faec33a01186d9b2a"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000084/glxy-20260630xpressrelease.htm",
+  "published": "2026-08-05",
+  "accessed": "2026-12-21",
+  "publisher": "Galaxy Digital Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "0469c2044b324daa211b2d4ec70bc2658fce6e5038a9946b7ac9a7c90bb5c863"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000108/glxy-20260930xpressrelease.htm",
+  "published": "2026-10-27",
+  "accessed": "2026-12-21",
+  "publisher": "Galaxy Digital Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "c57d5c4ae61c6da96514f89878cfcd7fa5b7e3de54f8268559cc614ac9564a64"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000112/glxy-20260930.htm",
+  "published": "2026-11-09",
+  "accessed": "2026-12-21",
+  "publisher": "Galaxy Digital 10-Q",
+  "license_note": "Public record / company disclosure; brief quote only, no redistribution of full text",
+  "sha256": "9ace9bc6ed8d48c632c214d984920aada8c25043edbddbf0af7cd8b4faf71fda"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125024971/ef20051646_ex99-1.htm",
+  "published": "2025-07-07",
+  "accessed": "2026-12-21",
+  "publisher": "IREN Ltd (8-K Ex.99.1, June 2025 monthly update)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "b6d87dd3bca15fe4d81d2dc8e2246d104ee066bf413d8b366b72e2d6b51b8c4d"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125040072/ef20058139_ex99-1.htm",
+  "published": "2025-11-03",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "e1f5062fd10c5d05c564475bbd849d0b2b4d205ecccf0657e02229101b31dd86"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000003/irendec2024monthlyupdate.htm",
+  "published": "2025-01-07",
+  "accessed": "2026-12-21",
+  "publisher": "IREN Ltd (6-K, December 2024 monthly update)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "6d513e3b4edbe2474e397f5d28db327b1cd44d9c41375b7f2ffcea93b76e7aaa"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000031/pressreleasemarch2025mon.htm",
+  "published": "2025-04-04",
+  "accessed": "2026-12-21",
+  "publisher": "IREN Ltd (6-K, March 2025 monthly update)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "636233c5564580d22e268e9d133336fa5d93a998d4f393094308bf56b458167f"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000063/iren-20250630.htm",
+  "published": "2025-08-28",
+  "accessed": "2026-12-21",
+  "publisher": "IREN Ltd (10-K)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "e088d7afa46d3247fd0476cbde74cbd20e55b3abaee7682d2fe7a9bdc9b853ee"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884825000079/q1fy26resultspressreleas.htm",
+  "published": "2025-11-06",
+  "accessed": "2026-12-21",
+  "publisher": "IREN Ltd (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "2e60c39a4774154366b387ecaded5fe0b5b1bbe98d32ae7a1523891c010d01f6"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000025/irenreportsq3fy26results.htm",
+  "published": "2026-05-07",
+  "accessed": "2026-12-21",
+  "publisher": "IREN Ltd (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "797967ab957a2bde45c4825aab3a2e1c2de4bf74e47bd5969ce97f87794f9231"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000051/irenreportsfy26results.htm",
+  "published": "2026-08-27",
+  "accessed": "2026-12-21",
+  "publisher": "IREN Ltd (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "28ece7b4b4f3e132809d2688365565175aaa12eda2599e0fed483ea1f050d736"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+  "published": "2026-08-27",
+  "accessed": "2026-12-21",
+  "publisher": "IREN Ltd (10-K)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "f0d8919c22bda1ed784c2fbcc0bb6ed4c7c8d2d227a757ba87460afd6a584449"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+  "published": "2026-11-05",
+  "accessed": "2026-12-21",
+  "publisher": "IREN Ltd (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "08c550d16eba8b4a6f64518f053b31849b4eacd31472d71f61d3ce7d2c871ffa"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+  "published": "2026-11-05",
+  "accessed": "2026-12-21",
+  "publisher": "IREN Ltd (10-Q)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "d18da0ad83e149e4511b2f86a24b51b7e6ce464affdca9e3034e1fb77b36632b"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465925122052/hut-20251217xex99d1.htm",
+  "published": "2025-12-17",
+  "accessed": "2026-12-21",
+  "publisher": null,
+  "license_note": "Public SEC EDGAR filing; company-authored; facts and quotes <=20 words used",
+  "sha256": "fd578b9672fa770bfb3327baefd482114fa7875feb2a66b06ad277e332d9a828"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm",
+  "published": "2026-11-12",
+  "accessed": "2026-12-21",
+  "publisher": "Fermi Inc. (8-K Ex.99.1)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "f9818ff9db17b53f78ea2291a31b0acd369b7976a1cb8bea7479e01b79cf7a99"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+  "published": "2026-11-12",
+  "accessed": "2026-12-21",
+  "publisher": "Fermi Inc. (8-K Ex.99.2 presentation)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "884c791470b8bf0ab4aae6be28d67f0d0e592feaf3f366abe0e0d61dfb8ed792"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000010/frmi-20251231.htm",
+  "published": "2026-03-30",
+  "accessed": "2026-12-21",
+  "publisher": "Fermi Inc. (10-K FY2025)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "1a6dee4964c27f42a9ba2e5d9fe36e548e273e1cd99e9fee8a3bb28a388c4155"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000051/frmi-20260630.htm",
+  "published": "2026-08-14",
+  "accessed": "2026-12-21",
+  "publisher": "Fermi Inc. (10-Q Q2 2026)",
+  "license_note": "SEC EDGAR public filing/exhibit (US public record). Company-authored text; only short attributed quotes (<=20 words) reproduced.",
+  "sha256": "d64cba5789eb5b88d7c1039613784866b9289924348a0d974f6cf7fb92e69c84"
+ },
+ {
+  "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+  "published": "2026-11-12",
+  "accessed": "2026-12-21",
+  "publisher": "Fermi Inc. 10-Q",
+  "license_note": "Public record / company disclosure; brief quote only, no redistribution of full text",
+  "sha256": "0b35367449de59b29eb1a708257df2967d2e0c0e475eeed4f2b2ee1963b4f6a5"
+ },
+ {
+  "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026017746",
+  "published": "registered 2026-04-15",
+  "accessed": "2026-12-21",
+  "publisher": "Texas Dept. of Licensing and Regulation (TABS)",
+  "license_note": "Texas public record",
+  "sha256": "3d86971ad52351c13fee760061f4744786bc1cadd42fd69f4e99fa526812d6a9"
+ }
+]
