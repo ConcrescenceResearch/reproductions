@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concrescence"
+version = "1.0.1"
+description = "Client for the Concrescence API"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["public-records", "api-client", "open-data", "mcp", "provenance"]
+
+[project.urls]
+Homepage = "https://concrescence.si/developers/"
+Documentation = "https://concrescence.si/developers/"
+"API plans" = "https://concrescence.si/developers/#dev-plans"
+Products = "https://concrescence.si/products/"
+Research = "https://concrescence.si/research/"
+Integrations = "https://concrescence.si/integrations/"
+Dataset = "https://huggingface.co/datasets/ConcrescenceResearch/concrescence-public-records"
+Support = "https://concrescence.si/contact/"
+Privacy = "https://concrescence.si/privacy/"
+
+[tool.setuptools]
+packages = ["concrescence"]
+license-files = ["LICENSE"]
