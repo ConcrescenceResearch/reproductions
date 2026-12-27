@@ -1,0 +1,660 @@
+{
+  "fixed_same_year_endpoint": true,
+  "definition": "Within 3 calendar months after scheduled month; equal October endpoint in following year for full 2023\u201325 cohorts. 2026 Jan\u2013July uses October 2026. Unknown missing or missing COD; late includes still planned and canceled. EIA plant-level co-location proxy is not proof of standalone status.",
+  "audit": {
+    "2023": {
+      "on_time_90": 42,
+      "late": 56,
+      "unknown": 7
+    },
+    "2024": {
+      "on_time_90": 60,
+      "late": 77
+    },
+    "2025": {
+      "on_time_90": 83,
+      "late": 63
+    },
+    "2026": {
+      "on_time_90": 87,
+      "late": 76,
+      "unknown": 6
+    }
+  },
+  "hashes": {
+    "january_2023.xlsx": "52c173bfbef46d4850355e89a3f786cc4f749f9d2c9c01a73f74c31795ec5ec1",
+    "january_2024.xlsx": "d8fd6cd287dde8f0cafa4f511d4e2f92583a88ff912b5e03a569b5653958c6a7",
+    "january_2025.xlsx": "a4648d046ef136582a4aaa957086795329f62c38db7c8e55a548374eb4dcdf0f",
+    "january_2026.xlsx": "a02a0262c98e6b4fc8451e3f88c3983c2edd015b1bff2c5174df91e331ae9cf8",
+    "october_2023.xlsx": "adeca5591bc57cd398d62c015d2fe023e19231d45a8840ff61eca2063e465bb5",
+    "october_2024.xlsx": "7d8395666633692d765566a376bcb793318fef92de81a16ab5583ad2efe343dc",
+    "october_2025.xlsx": "cf560a5e9f3b4438bf5a1e485e07f6eee50fe16b52e224480c61e7fcb060a308",
+    "october_2026.xlsx": "18b37ac0aeb9e78da6fb0733dc857df2ed5c8f33dc506872fac7cdd61ab98a2c"
+  },
+  "cohorts": {
+    "2023": {
+      "all": {
+        "all": {
+          "on_time_90": {
+            "n": 42,
+            "mw": 2037.3000000000002
+          },
+          "late": {
+            "n": 56,
+            "mw": 2504.5000000000005
+          },
+          "unknown": {
+            "n": 7,
+            "mw": 21.700000000000003
+          }
+        }
+      },
+      "stage": {
+        "V": {
+          "on_time_90": {
+            "n": 25,
+            "mw": 1317.7
+          },
+          "late": {
+            "n": 34,
+            "mw": 1847.1000000000004
+          },
+          "unknown": {
+            "n": 7,
+            "mw": 21.700000000000003
+          }
+        },
+        "U": {
+          "on_time_90": {
+            "n": 10,
+            "mw": 668.3
+          },
+          "late": {
+            "n": 10,
+            "mw": 419.4
+          }
+        },
+        "TS": {
+          "on_time_90": {
+            "n": 7,
+            "mw": 51.3
+          },
+          "late": {
+            "n": 10,
+            "mw": 153.0
+          }
+        },
+        "T": {
+          "late": {
+            "n": 2,
+            "mw": 85.0
+          }
+        }
+      },
+      "december": {
+        "0": {
+          "on_time_90": {
+            "n": 42,
+            "mw": 2037.3000000000002
+          },
+          "late": {
+            "n": 56,
+            "mw": 2504.5000000000005
+          },
+          "unknown": {
+            "n": 7,
+            "mw": 21.700000000000003
+          }
+        }
+      },
+      "co_location": {
+        "other_technology_present": {
+          "on_time_90": {
+            "n": 29,
+            "mw": 1188.5
+          },
+          "late": {
+            "n": 20,
+            "mw": 928.4
+          }
+        },
+        "battery_only_observed": {
+          "on_time_90": {
+            "n": 13,
+            "mw": 848.8
+          },
+          "late": {
+            "n": 36,
+            "mw": 1576.1000000000001
+          },
+          "unknown": {
+            "n": 7,
+            "mw": 21.700000000000003
+          }
+        }
+      },
+      "resolved_only": {
+        "resolved": {
+          "on_time_90": {
+            "n": 42,
+            "mw": 2037.3000000000002
+          },
+          "late": {
+            "n": 56,
+            "mw": 2504.5000000000005
+          }
+        },
+        "unknown": {
+          "unknown": {
+            "n": 7,
+            "mw": 21.700000000000003
+          }
+        }
+      },
+      "battery_only_resolved": {
+        "excluded": {
+          "on_time_90": {
+            "n": 29,
+            "mw": 1188.5
+          },
+          "late": {
+            "n": 20,
+            "mw": 928.4
+          },
+          "unknown": {
+            "n": 7,
+            "mw": 21.700000000000003
+          }
+        },
+        "included": {
+          "on_time_90": {
+            "n": 13,
+            "mw": 848.8
+          },
+          "late": {
+            "n": 36,
+            "mw": 1576.1000000000001
+          }
+        }
+      },
+      "jan_jul": {
+        "jan_jul": {
+          "on_time_90": {
+            "n": 42,
+            "mw": 2037.3000000000002
+          },
+          "late": {
+            "n": 56,
+            "mw": 2504.5000000000005
+          },
+          "unknown": {
+            "n": 7,
+            "mw": 21.700000000000003
+          }
+        }
+      }
+    },
+    "2024": {
+      "all": {
+        "all": {
+          "on_time_90": {
+            "n": 60,
+            "mw": 4473.800000000001
+          },
+          "late": {
+            "n": 77,
+            "mw": 4250.6
+          }
+        }
+      },
+      "stage": {
+        "V": {
+          "on_time_90": {
+            "n": 24,
+            "mw": 2443.3
+          },
+          "late": {
+            "n": 33,
+            "mw": 2424.0
+          }
+        },
+        "U": {
+          "on_time_90": {
+            "n": 13,
+            "mw": 1090.6
+          },
+          "late": {
+            "n": 25,
+            "mw": 1236.4
+          }
+        },
+        "TS": {
+          "on_time_90": {
+            "n": 20,
+            "mw": 601.2999999999998
+          },
+          "late": {
+            "n": 16,
+            "mw": 536.0
+          }
+        },
+        "T": {
+          "on_time_90": {
+            "n": 2,
+            "mw": 237.0
+          }
+        },
+        "P": {
+          "on_time_90": {
+            "n": 1,
+            "mw": 101.6
+          }
+        },
+        "L": {
+          "late": {
+            "n": 3,
+            "mw": 54.2
+          }
+        }
+      },
+      "december": {
+        "0": {
+          "on_time_90": {
+            "n": 60,
+            "mw": 4473.800000000001
+          },
+          "late": {
+            "n": 77,
+            "mw": 4250.6
+          }
+        }
+      },
+      "co_location": {
+        "other_technology_present": {
+          "on_time_90": {
+            "n": 22,
+            "mw": 1589.9
+          },
+          "late": {
+            "n": 23,
+            "mw": 1648.0
+          }
+        },
+        "battery_only_observed": {
+          "late": {
+            "n": 54,
+            "mw": 2602.6
+          },
+          "on_time_90": {
+            "n": 38,
+            "mw": 2883.8999999999996
+          }
+        }
+      },
+      "resolved_only": {
+        "resolved": {
+          "on_time_90": {
+            "n": 60,
+            "mw": 4473.800000000001
+          },
+          "late": {
+            "n": 77,
+            "mw": 4250.6
+          }
+        }
+      },
+      "battery_only_resolved": {
+        "excluded": {
+          "on_time_90": {
+            "n": 22,
+            "mw": 1589.9
+          },
+          "late": {
+            "n": 23,
+            "mw": 1648.0
+          }
+        },
+        "included": {
+          "late": {
+            "n": 54,
+            "mw": 2602.6
+          },
+          "on_time_90": {
+            "n": 38,
+            "mw": 2883.8999999999996
+          }
+        }
+      },
+      "jan_jul": {
+        "jan_jul": {
+          "on_time_90": {
+            "n": 60,
+            "mw": 4473.800000000001
+          },
+          "late": {
+            "n": 77,
+            "mw": 4250.6
+          }
+        }
+      }
+    },
+    "2025": {
+      "all": {
+        "all": {
+          "on_time_90": {
+            "n": 83,
+            "mw": 7326.200000000001
+          },
+          "late": {
+            "n": 63,
+            "mw": 4162.0
+          }
+        }
+      },
+      "stage": {
+        "V": {
+          "on_time_90": {
+            "n": 36,
+            "mw": 3261.1
+          },
+          "late": {
+            "n": 29,
+            "mw": 1880.5999999999997
+          }
+        },
+        "TS": {
+          "late": {
+            "n": 11,
+            "mw": 872.5
+          },
+          "on_time_90": {
+            "n": 29,
+            "mw": 2060.4
+          }
+        },
+        "U": {
+          "late": {
+            "n": 20,
+            "mw": 1127.9
+          },
+          "on_time_90": {
+            "n": 18,
+            "mw": 2004.7
+          }
+        },
+        "L": {
+          "late": {
+            "n": 2,
+            "mw": 256.0
+          }
+        },
+        "T": {
+          "late": {
+            "n": 1,
+            "mw": 25.0
+          }
+        }
+      },
+      "december": {
+        "0": {
+          "on_time_90": {
+            "n": 83,
+            "mw": 7326.200000000001
+          },
+          "late": {
+            "n": 63,
+            "mw": 4162.0
+          }
+        }
+      },
+      "co_location": {
+        "other_technology_present": {
+          "on_time_90": {
+            "n": 22,
+            "mw": 1855.1
+          },
+          "late": {
+            "n": 28,
+            "mw": 1132.3
+          }
+        },
+        "battery_only_observed": {
+          "on_time_90": {
+            "n": 61,
+            "mw": 5471.099999999999
+          },
+          "late": {
+            "n": 35,
+            "mw": 3029.7
+          }
+        }
+      },
+      "resolved_only": {
+        "resolved": {
+          "on_time_90": {
+            "n": 83,
+            "mw": 7326.200000000001
+          },
+          "late": {
+            "n": 63,
+            "mw": 4162.0
+          }
+        }
+      },
+      "battery_only_resolved": {
+        "excluded": {
+          "on_time_90": {
+            "n": 22,
+            "mw": 1855.1
+          },
+          "late": {
+            "n": 28,
+            "mw": 1132.3
+          }
+        },
+        "included": {
+          "on_time_90": {
+            "n": 61,
+            "mw": 5471.099999999999
+          },
+          "late": {
+            "n": 35,
+            "mw": 3029.7
+          }
+        }
+      },
+      "jan_jul": {
+        "jan_jul": {
+          "on_time_90": {
+            "n": 83,
+            "mw": 7326.200000000001
+          },
+          "late": {
+            "n": 63,
+            "mw": 4162.0
+          }
+        }
+      }
+    },
+    "2026": {
+      "all": {
+        "all": {
+          "on_time_90": {
+            "n": 87,
+            "mw": 7990.099999999998
+          },
+          "late": {
+            "n": 76,
+            "mw": 6210.5
+          },
+          "unknown": {
+            "n": 6,
+            "mw": 271.5
+          }
+        }
+      },
+      "stage": {
+        "TS": {
+          "on_time_90": {
+            "n": 37,
+            "mw": 2309.9000000000005
+          },
+          "late": {
+            "n": 12,
+            "mw": 772.6
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 0.5
+          }
+        },
+        "V": {
+          "late": {
+            "n": 33,
+            "mw": 2686.3
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 2.0
+          },
+          "on_time_90": {
+            "n": 31,
+            "mw": 3757.5000000000005
+          }
+        },
+        "U": {
+          "on_time_90": {
+            "n": 19,
+            "mw": 1922.7000000000003
+          },
+          "late": {
+            "n": 29,
+            "mw": 2515.9
+          },
+          "unknown": {
+            "n": 4,
+            "mw": 269.0
+          }
+        },
+        "T": {
+          "late": {
+            "n": 1,
+            "mw": 110.0
+          }
+        },
+        "L": {
+          "late": {
+            "n": 1,
+            "mw": 125.7
+          }
+        }
+      },
+      "december": {
+        "0": {
+          "on_time_90": {
+            "n": 87,
+            "mw": 7990.099999999998
+          },
+          "late": {
+            "n": 76,
+            "mw": 6210.5
+          },
+          "unknown": {
+            "n": 6,
+            "mw": 271.5
+          }
+        }
+      },
+      "co_location": {
+        "other_technology_present": {
+          "on_time_90": {
+            "n": 21,
+            "mw": 1852.8
+          },
+          "late": {
+            "n": 25,
+            "mw": 1437.7
+          },
+          "unknown": {
+            "n": 4,
+            "mw": 157.5
+          }
+        },
+        "battery_only_observed": {
+          "on_time_90": {
+            "n": 66,
+            "mw": 6137.3
+          },
+          "late": {
+            "n": 51,
+            "mw": 4772.8
+          },
+          "unknown": {
+            "n": 2,
+            "mw": 114.0
+          }
+        }
+      },
+      "resolved_only": {
+        "resolved": {
+          "on_time_90": {
+            "n": 87,
+            "mw": 7990.099999999998
+          },
+          "late": {
+            "n": 76,
+            "mw": 6210.5
+          }
+        },
+        "unknown": {
+          "unknown": {
+            "n": 6,
+            "mw": 271.5
+          }
+        }
+      },
+      "battery_only_resolved": {
+        "excluded": {
+          "on_time_90": {
+            "n": 21,
+            "mw": 1852.8
+          },
+          "late": {
+            "n": 25,
+            "mw": 1437.7
+          },
+          "unknown": {
+            "n": 6,
+            "mw": 271.5
+          }
+        },
+        "included": {
+          "on_time_90": {
+            "n": 66,
+            "mw": 6137.3
+          },
+          "late": {
+            "n": 51,
+            "mw": 4772.8
+          }
+        }
+      },
+      "jan_jul": {
+        "jan_jul": {
+          "on_time_90": {
+            "n": 87,
+            "mw": 7990.099999999998
+          },
+          "late": {
+            "n": 76,
+            "mw": 6210.5
+          },
+          "unknown": {
+            "n": 6,
+            "mw": 271.5
+          }
+        }
+      }
+    }
+  }
+}
