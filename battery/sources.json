@@ -1,0 +1,50 @@
+[
+  {
+    "file": "january_2023.xlsx",
+    "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2023.xlsx",
+    "fallback_url": "https://www.eia.gov/electricity/data/eia860m/xls/january_generator2023.xlsx",
+    "sha256": "52c173bfbef46d4850355e89a3f786cc4f749f9d2c9c01a73f74c31795ec5ec1"
+  },
+  {
+    "file": "january_2024.xlsx",
+    "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2024.xlsx",
+    "fallback_url": "https://www.eia.gov/electricity/data/eia860m/xls/january_generator2024.xlsx",
+    "sha256": "d8fd6cd287dde8f0cafa4f511d4e2f92583a88ff912b5e03a569b5653958c6a7"
+  },
+  {
+    "file": "january_2025.xlsx",
+    "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2025.xlsx",
+    "fallback_url": "https://www.eia.gov/electricity/data/eia860m/xls/january_generator2025.xlsx",
+    "sha256": "a4648d046ef136582a4aaa957086795329f62c38db7c8e55a548374eb4dcdf0f"
+  },
+  {
+    "file": "january_2026.xlsx",
+    "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2026.xlsx",
+    "fallback_url": "https://www.eia.gov/electricity/data/eia860m/xls/january_generator2026.xlsx",
+    "sha256": "a02a0262c98e6b4fc8451e3f88c3983c2edd015b1bff2c5174df91e331ae9cf8"
+  },
+  {
+    "file": "october_2023.xlsx",
+    "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/october_generator2023.xlsx",
+    "fallback_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2023.xlsx",
+    "sha256": "adeca5591bc57cd398d62c015d2fe023e19231d45a8840ff61eca2063e465bb5"
+  },
+  {
+    "file": "october_2024.xlsx",
+    "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/october_generator2024.xlsx",
+    "fallback_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2024.xlsx",
+    "sha256": "7d8395666633692d765566a376bcb793318fef92de81a16ab5583ad2efe343dc"
+  },
+  {
+    "file": "october_2025.xlsx",
+    "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/october_generator2025.xlsx",
+    "fallback_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2025.xlsx",
+    "sha256": "cf560a5e9f3b4438bf5a1e485e07f6eee50fe16b52e224480c61e7fcb060a308"
+  },
+  {
+    "file": "october_2026.xlsx",
+    "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+    "fallback_url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/october_generator2026.xlsx",
+    "sha256": "18b37ac0aeb9e78da6fb0733dc857df2ed5c8f33dc506872fac7cdd61ab98a2c"
+  }
+]
