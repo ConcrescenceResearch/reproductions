@@ -1,0 +1,102 @@
+[
+  {
+    "year": 2025,
+    "through_month": 12,
+    "train_rows": 137,
+    "test_rows": 221,
+    "train_years": [
+      2023
+    ],
+    "test_mw": 19604.0,
+    "observed_unit_share": 0.49321266968325794,
+    "models": {
+      "pooled": {
+        "brier_units": 0.26287039691182246,
+        "brier_mw": 0.2748080177073968,
+        "predicted_unit_share": 0.37956204379562014
+      },
+      "quarter": {
+        "brier_units": 0.2536421434385524,
+        "brier_mw": 0.2701392721923009,
+        "predicted_unit_share": 0.36905079485255826
+      },
+      "stage": {
+        "brier_units": 0.25387176500191544,
+        "brier_mw": 0.2722505543668094,
+        "predicted_unit_share": 0.37164985121396277
+      },
+      "stage_december": {
+        "brier_units": 0.25326907937211796,
+        "brier_mw": 0.2693308007477809,
+        "predicted_unit_share": 0.3800198990794707
+      }
+    }
+  },
+  {
+    "year": 2025,
+    "through_month": 7,
+    "train_rows": 98,
+    "test_rows": 146,
+    "train_years": [
+      2023
+    ],
+    "test_mw": 11488.199999999999,
+    "observed_unit_share": 0.5684931506849316,
+    "models": {
+      "pooled": {
+        "brier_units": 0.2648867766284598,
+        "brier_mw": 0.2747756437927969,
+        "predicted_unit_share": 0.4285714285714292
+      },
+      "quarter": {
+        "brier_units": 0.2638406676513524,
+        "brier_mw": 0.2736698287249794,
+        "predicted_unit_share": 0.43244524555679176
+      },
+      "stage": {
+        "brier_units": 0.26636165432438874,
+        "brier_mw": 0.2727415082625078,
+        "predicted_unit_share": 0.4327379118017854
+      },
+      "stage_december": {
+        "brier_units": 0.26636165432438874,
+        "brier_mw": 0.2727415082625078,
+        "predicted_unit_share": 0.4327379118017854
+      }
+    }
+  },
+  {
+    "year": 2026,
+    "through_month": 7,
+    "train_rows": 229,
+    "test_rows": 169,
+    "train_years": [
+      2023,
+      2024
+    ],
+    "test_mw": 14472.099999999991,
+    "observed_unit_share": 0.514792899408284,
+    "models": {
+      "pooled": {
+        "brier_units": 0.2545944842606444,
+        "brier_mw": 0.2586677160923954,
+        "predicted_unit_share": 0.4454148471615723
+      },
+      "quarter": {
+        "brier_units": 0.253331539465642,
+        "brier_mw": 0.261309809383207,
+        "predicted_unit_share": 0.4432749172457981
+      },
+      "stage": {
+        "brier_units": 0.245887700251922,
+        "brier_mw": 0.25607699841200604,
+        "predicted_unit_share": 0.4462755473314186
+      },
+      "stage_december": {
+        "brier_units": 0.245887700251922,
+        "brier_mw": 0.25607699841200604,
+        "predicted_unit_share": 0.4462755473314186
+      }
+    }
+  }
+]

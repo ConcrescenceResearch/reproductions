@@ -1,0 +1,870 @@
+{
+  "fixed_same_year_endpoint": false,
+  "definition": "Within 3 calendar months after scheduled month; equal October endpoint in following year for full 2023\u201325 cohorts. 2026 Jan\u2013July uses October 2026. Unknown missing or missing COD; late includes still planned and canceled. EIA plant-level co-location proxy is not proof of standalone status.",
+  "audit": {
+    "2023": {
+      "on_time_90": 52,
+      "late": 97,
+      "nonbattery_endpoint": 1,
+      "unknown": 9
+    },
+    "2024": {
+      "on_time_90": 79,
+      "late": 143,
+      "unknown": 3
+    },
+    "2025": {
+      "on_time_90": 109,
+      "late": 110,
+      "unknown": 2,
+      "nonbattery_endpoint": 1
+    },
+    "2026": {
+      "on_time_90": 87,
+      "late": 76,
+      "unknown": 6
+    }
+  },
+  "hashes": {
+    "january_2023.xlsx": "52c173bfbef46d4850355e89a3f786cc4f749f9d2c9c01a73f74c31795ec5ec1",
+    "january_2024.xlsx": "d8fd6cd287dde8f0cafa4f511d4e2f92583a88ff912b5e03a569b5653958c6a7",
+    "january_2025.xlsx": "a4648d046ef136582a4aaa957086795329f62c38db7c8e55a548374eb4dcdf0f",
+    "january_2026.xlsx": "a02a0262c98e6b4fc8451e3f88c3983c2edd015b1bff2c5174df91e331ae9cf8",
+    "october_2023.xlsx": "adeca5591bc57cd398d62c015d2fe023e19231d45a8840ff61eca2063e465bb5",
+    "october_2024.xlsx": "7d8395666633692d765566a376bcb793318fef92de81a16ab5583ad2efe343dc",
+    "october_2025.xlsx": "cf560a5e9f3b4438bf5a1e485e07f6eee50fe16b52e224480c61e7fcb060a308",
+    "october_2026.xlsx": "18b37ac0aeb9e78da6fb0733dc857df2ed5c8f33dc506872fac7cdd61ab98a2c"
+  },
+  "cohorts": {
+    "2023": {
+      "all": {
+        "all": {
+          "on_time_90": {
+            "n": 52,
+            "mw": 3305.0000000000005
+          },
+          "late": {
+            "n": 97,
+            "mw": 4992.400000000001
+          },
+          "unknown": {
+            "n": 9,
+            "mw": 267.69999999999993
+          }
+        }
+      },
+      "stage": {
+        "V": {
+          "on_time_90": {
+            "n": 26,
+            "mw": 1466.7
+          },
+          "late": {
+            "n": 34,
+            "mw": 1689.1000000000001
+          },
+          "unknown": {
+            "n": 8,
+            "mw": 231.69999999999996
+          }
+        },
+        "U": {
+          "on_time_90": {
+            "n": 18,
+            "mw": 1655.0
+          },
+          "late": {
+            "n": 23,
+            "mw": 2118.8
+          }
+        },
+        "TS": {
+          "on_time_90": {
+            "n": 7,
+            "mw": 51.3
+          },
+          "late": {
+            "n": 10,
+            "mw": 153.0
+          }
+        },
+        "T": {
+          "late": {
+            "n": 22,
+            "mw": 813.5
+          },
+          "on_time_90": {
+            "n": 1,
+            "mw": 132.0
+          }
+        },
+        "P": {
+          "late": {
+            "n": 7,
+            "mw": 203.0
+          }
+        },
+        "L": {
+          "unknown": {
+            "n": 1,
+            "mw": 36.0
+          },
+          "late": {
+            "n": 1,
+            "mw": 15.0
+          }
+        }
+      },
+      "december": {
+        "0": {
+          "on_time_90": {
+            "n": 52,
+            "mw": 3305.0000000000005
+          },
+          "late": {
+            "n": 81,
+            "mw": 4033.9000000000005
+          },
+          "unknown": {
+            "n": 8,
+            "mw": 231.69999999999996
+          }
+        },
+        "1": {
+          "unknown": {
+            "n": 1,
+            "mw": 36.0
+          },
+          "late": {
+            "n": 16,
+            "mw": 958.5
+          }
+        }
+      },
+      "co_location": {
+        "other_technology_present": {
+          "on_time_90": {
+            "n": 35,
+            "mw": 1941.3000000000002
+          },
+          "late": {
+            "n": 43,
+            "mw": 2255.8
+          },
+          "unknown": {
+            "n": 2,
+            "mw": 246.0
+          }
+        },
+        "battery_only_observed": {
+          "on_time_90": {
+            "n": 17,
+            "mw": 1363.7
+          },
+          "late": {
+            "n": 54,
+            "mw": 2736.6000000000004
+          },
+          "unknown": {
+            "n": 7,
+            "mw": 21.700000000000003
+          }
+        }
+      },
+      "resolved_only": {
+        "resolved": {
+          "on_time_90": {
+            "n": 52,
+            "mw": 3305.0000000000005
+          },
+          "late": {
+            "n": 97,
+            "mw": 4992.400000000001
+          }
+        },
+        "unknown": {
+          "unknown": {
+            "n": 9,
+            "mw": 267.69999999999993
+          }
+        }
+      },
+      "battery_only_resolved": {
+        "excluded": {
+          "on_time_90": {
+            "n": 35,
+            "mw": 1941.3000000000002
+          },
+          "late": {
+            "n": 43,
+            "mw": 2255.8
+          },
+          "unknown": {
+            "n": 9,
+            "mw": 267.69999999999993
+          }
+        },
+        "included": {
+          "on_time_90": {
+            "n": 17,
+            "mw": 1363.7
+          },
+          "late": {
+            "n": 54,
+            "mw": 2736.6000000000004
+          }
+        }
+      },
+      "jan_jul": {
+        "jan_jul": {
+          "on_time_90": {
+            "n": 42,
+            "mw": 2037.3000000000002
+          },
+          "late": {
+            "n": 55,
+            "mw": 2294.5000000000005
+          },
+          "unknown": {
+            "n": 8,
+            "mw": 231.69999999999996
+          }
+        },
+        "aug_dec": {
+          "late": {
+            "n": 42,
+            "mw": 2697.9
+          },
+          "on_time_90": {
+            "n": 10,
+            "mw": 1267.6999999999998
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 36.0
+          }
+        }
+      }
+    },
+    "2024": {
+      "all": {
+        "all": {
+          "on_time_90": {
+            "n": 79,
+            "mw": 6058.6
+          },
+          "late": {
+            "n": 143,
+            "mw": 8392.300000000001
+          },
+          "unknown": {
+            "n": 3,
+            "mw": 155.0
+          }
+        }
+      },
+      "stage": {
+        "V": {
+          "on_time_90": {
+            "n": 30,
+            "mw": 2604.1000000000004
+          },
+          "late": {
+            "n": 36,
+            "mw": 2561.0
+          }
+        },
+        "U": {
+          "on_time_90": {
+            "n": 23,
+            "mw": 2094.6
+          },
+          "late": {
+            "n": 48,
+            "mw": 3006.0
+          },
+          "unknown": {
+            "n": 3,
+            "mw": 155.0
+          }
+        },
+        "TS": {
+          "on_time_90": {
+            "n": 20,
+            "mw": 601.2999999999998
+          },
+          "late": {
+            "n": 16,
+            "mw": 536.0
+          }
+        },
+        "T": {
+          "on_time_90": {
+            "n": 3,
+            "mw": 437.0
+          },
+          "late": {
+            "n": 5,
+            "mw": 114.8
+          }
+        },
+        "P": {
+          "on_time_90": {
+            "n": 2,
+            "mw": 171.6
+          },
+          "late": {
+            "n": 28,
+            "mw": 1907.5
+          }
+        },
+        "L": {
+          "late": {
+            "n": 10,
+            "mw": 267.0
+          },
+          "on_time_90": {
+            "n": 1,
+            "mw": 150.0
+          }
+        }
+      },
+      "december": {
+        "0": {
+          "on_time_90": {
+            "n": 72,
+            "mw": 5195.6
+          },
+          "late": {
+            "n": 96,
+            "mw": 4891.700000000001
+          },
+          "unknown": {
+            "n": 2,
+            "mw": 115.0
+          }
+        },
+        "1": {
+          "late": {
+            "n": 47,
+            "mw": 3500.6000000000004
+          },
+          "on_time_90": {
+            "n": 7,
+            "mw": 863.0
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 40.0
+          }
+        }
+      },
+      "co_location": {
+        "other_technology_present": {
+          "on_time_90": {
+            "n": 27,
+            "mw": 2235.9
+          },
+          "late": {
+            "n": 46,
+            "mw": 2501.1
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 100.0
+          }
+        },
+        "battery_only_observed": {
+          "late": {
+            "n": 97,
+            "mw": 5891.2
+          },
+          "on_time_90": {
+            "n": 52,
+            "mw": 3822.7
+          },
+          "unknown": {
+            "n": 2,
+            "mw": 55.0
+          }
+        }
+      },
+      "resolved_only": {
+        "resolved": {
+          "on_time_90": {
+            "n": 79,
+            "mw": 6058.6
+          },
+          "late": {
+            "n": 143,
+            "mw": 8392.300000000001
+          }
+        },
+        "unknown": {
+          "unknown": {
+            "n": 3,
+            "mw": 155.0
+          }
+        }
+      },
+      "battery_only_resolved": {
+        "excluded": {
+          "on_time_90": {
+            "n": 27,
+            "mw": 2235.9
+          },
+          "late": {
+            "n": 46,
+            "mw": 2501.1
+          },
+          "unknown": {
+            "n": 3,
+            "mw": 155.0
+          }
+        },
+        "included": {
+          "late": {
+            "n": 97,
+            "mw": 5891.2
+          },
+          "on_time_90": {
+            "n": 52,
+            "mw": 3822.7
+          }
+        }
+      },
+      "jan_jul": {
+        "jan_jul": {
+          "on_time_90": {
+            "n": 60,
+            "mw": 4473.800000000001
+          },
+          "late": {
+            "n": 76,
+            "mw": 4150.6
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 100.0
+          }
+        },
+        "aug_dec": {
+          "late": {
+            "n": 67,
+            "mw": 4241.7
+          },
+          "on_time_90": {
+            "n": 19,
+            "mw": 1584.8
+          },
+          "unknown": {
+            "n": 2,
+            "mw": 55.0
+          }
+        }
+      }
+    },
+    "2025": {
+      "all": {
+        "all": {
+          "on_time_90": {
+            "n": 109,
+            "mw": 10640.500000000002
+          },
+          "late": {
+            "n": 110,
+            "mw": 8901.5
+          },
+          "unknown": {
+            "n": 2,
+            "mw": 62.0
+          }
+        }
+      },
+      "stage": {
+        "V": {
+          "on_time_90": {
+            "n": 42,
+            "mw": 3694.5
+          },
+          "late": {
+            "n": 32,
+            "mw": 1932.4999999999998
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 2.0
+          }
+        },
+        "TS": {
+          "late": {
+            "n": 10,
+            "mw": 772.5
+          },
+          "on_time_90": {
+            "n": 31,
+            "mw": 2212.4
+          }
+        },
+        "U": {
+          "late": {
+            "n": 32,
+            "mw": 2922.7
+          },
+          "on_time_90": {
+            "n": 24,
+            "mw": 2669.6
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 60.0
+          }
+        },
+        "L": {
+          "late": {
+            "n": 10,
+            "mw": 663.2
+          },
+          "on_time_90": {
+            "n": 2,
+            "mw": 102.0
+          }
+        },
+        "T": {
+          "late": {
+            "n": 9,
+            "mw": 739.8
+          },
+          "on_time_90": {
+            "n": 4,
+            "mw": 610.0
+          }
+        },
+        "P": {
+          "on_time_90": {
+            "n": 6,
+            "mw": 1352.0
+          },
+          "late": {
+            "n": 17,
+            "mw": 1870.8
+          }
+        }
+      },
+      "december": {
+        "0": {
+          "on_time_90": {
+            "n": 99,
+            "mw": 8899.500000000002
+          },
+          "late": {
+            "n": 78,
+            "mw": 5816.5
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 2.0
+          }
+        },
+        "1": {
+          "late": {
+            "n": 32,
+            "mw": 3085.0
+          },
+          "on_time_90": {
+            "n": 10,
+            "mw": 1741.0
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 60.0
+          }
+        }
+      },
+      "co_location": {
+        "other_technology_present": {
+          "on_time_90": {
+            "n": 35,
+            "mw": 3574.0
+          },
+          "late": {
+            "n": 51,
+            "mw": 2434.0
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 2.0
+          }
+        },
+        "battery_only_observed": {
+          "on_time_90": {
+            "n": 74,
+            "mw": 7066.499999999999
+          },
+          "late": {
+            "n": 59,
+            "mw": 6467.5
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 60.0
+          }
+        }
+      },
+      "resolved_only": {
+        "resolved": {
+          "on_time_90": {
+            "n": 109,
+            "mw": 10640.500000000002
+          },
+          "late": {
+            "n": 110,
+            "mw": 8901.5
+          }
+        },
+        "unknown": {
+          "unknown": {
+            "n": 2,
+            "mw": 62.0
+          }
+        }
+      },
+      "battery_only_resolved": {
+        "excluded": {
+          "on_time_90": {
+            "n": 35,
+            "mw": 3574.0
+          },
+          "late": {
+            "n": 51,
+            "mw": 2434.0
+          },
+          "unknown": {
+            "n": 2,
+            "mw": 62.0
+          }
+        },
+        "included": {
+          "on_time_90": {
+            "n": 74,
+            "mw": 7066.499999999999
+          },
+          "late": {
+            "n": 59,
+            "mw": 6467.5
+          }
+        }
+      },
+      "jan_jul": {
+        "jan_jul": {
+          "on_time_90": {
+            "n": 85,
+            "mw": 7427.400000000001
+          },
+          "late": {
+            "n": 60,
+            "mw": 4058.8000000000006
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 2.0
+          }
+        },
+        "aug_dec": {
+          "on_time_90": {
+            "n": 24,
+            "mw": 3213.1000000000004
+          },
+          "late": {
+            "n": 50,
+            "mw": 4842.700000000001
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 60.0
+          }
+        }
+      }
+    },
+    "2026": {
+      "all": {
+        "all": {
+          "on_time_90": {
+            "n": 87,
+            "mw": 7990.099999999998
+          },
+          "late": {
+            "n": 76,
+            "mw": 6210.5
+          },
+          "unknown": {
+            "n": 6,
+            "mw": 271.5
+          }
+        }
+      },
+      "stage": {
+        "TS": {
+          "on_time_90": {
+            "n": 37,
+            "mw": 2309.9000000000005
+          },
+          "late": {
+            "n": 12,
+            "mw": 772.6
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 0.5
+          }
+        },
+        "V": {
+          "late": {
+            "n": 33,
+            "mw": 2686.3
+          },
+          "unknown": {
+            "n": 1,
+            "mw": 2.0
+          },
+          "on_time_90": {
+            "n": 31,
+            "mw": 3757.5000000000005
+          }
+        },
+        "U": {
+          "on_time_90": {
+            "n": 19,
+            "mw": 1922.7000000000003
+          },
+          "late": {
+            "n": 29,
+            "mw": 2515.9
+          },
+          "unknown": {
+            "n": 4,
+            "mw": 269.0
+          }
+        },
+        "T": {
+          "late": {
+            "n": 1,
+            "mw": 110.0
+          }
+        },
+        "L": {
+          "late": {
+            "n": 1,
+            "mw": 125.7
+          }
+        }
+      },
+      "december": {
+        "0": {
+          "on_time_90": {
+            "n": 87,
+            "mw": 7990.099999999998
+          },
+          "late": {
+            "n": 76,
+            "mw": 6210.5
+          },
+          "unknown": {
+            "n": 6,
+            "mw": 271.5
+          }
+        }
+      },
+      "co_location": {
+        "other_technology_present": {
+          "on_time_90": {
+            "n": 21,
+            "mw": 1852.8
+          },
+          "late": {
+            "n": 25,
+            "mw": 1437.7
+          },
+          "unknown": {
+            "n": 4,
+            "mw": 157.5
+          }
+        },
+        "battery_only_observed": {
+          "on_time_90": {
+            "n": 66,
+            "mw": 6137.3
+          },
+          "late": {
+            "n": 51,
+            "mw": 4772.8
+          },
+          "unknown": {
+            "n": 2,
+            "mw": 114.0
+          }
+        }
+      },
+      "resolved_only": {
+        "resolved": {
+          "on_time_90": {
+            "n": 87,
+            "mw": 7990.099999999998
+          },
+          "late": {
+            "n": 76,
+            "mw": 6210.5
+          }
+        },
+        "unknown": {
+          "unknown": {
+            "n": 6,
+            "mw": 271.5
+          }
+        }
+      },
+      "battery_only_resolved": {
+        "excluded": {
+          "on_time_90": {
+            "n": 21,
+            "mw": 1852.8
+          },
+          "late": {
+            "n": 25,
+            "mw": 1437.7
+          },
+          "unknown": {
+            "n": 6,
+            "mw": 271.5
+          }
+        },
+        "included": {
+          "on_time_90": {
+            "n": 66,
+            "mw": 6137.3
+          },
+          "late": {
+            "n": 51,
+            "mw": 4772.8
+          }
+        }
+      },
+      "jan_jul": {
+        "jan_jul": {
+          "on_time_90": {
+            "n": 87,
+            "mw": 7990.099999999998
+          },
+          "late": {
+            "n": 76,
+            "mw": 6210.5
+          },
+          "unknown": {
+            "n": 6,
+            "mw": 271.5
+          }
+        }
+      }
+    }
+  }
+}
